@@ -1,0 +1,20 @@
+Felices dos meses — versión 9 editable
+
+Descomprime la carpeta completa y abre index.html en tu navegador.
+Para editar usa VS Code o cualquier editor de texto. Guarda en UTF-8 y recarga la página.
+
+index.html — portada, carta, dedicatorias y estructura.
+estilos.css — colores y diseño general.
+principal.js — álbum, mensajes de las fotos, contador, música y videos.
+motion.css y motion.js — animaciones y fotos de portada.
+garden.css y garden.js — jardín y las cinco razones para amarte.
+extras.css y extras.js — tiras de fotos y boletos para las citas.
+assets — fotos, videos silenciados, miniaturas y canción.
+
+Para sustituir una foto, conserva el nombre y formato o cambia las referencias.
+Si el navegador bloquea guardar las tiras al abrir el archivo directamente,
+usa Laragon. Copia la carpeta a C:\laragon\www, inicia Apache y abre
+http://localhost/Felices-dos-meses/ en tu computadora.
+
+Los cambios de esta copia no alteran la página publicada.
+El ZIP contiene fotos, videos y música personales. Compártelo con cuidado.

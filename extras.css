@@ -1,0 +1,21 @@
+.souvenirs{display:flex;flex-direction:row-reverse;align-items:center;justify-content:space-evenly;gap:32px}
+.gift{max-width:420px;text-align:left}
+.gift>p:not(.eyebrow),.plan p{color:#704453}
+.stripActions,.choose{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:23px}
+.stripActions .outline,.choose .outline{min-height:52px;display:inline-flex;align-items:center;justify-content:center;font-size:.94rem}
+.stripActions [hidden]{display:none}
+.booth{width:290px;min-height:230px;flex:none;align-self:center}
+.slot{height:74px;background:linear-gradient(#8d3d57,#571930);border:1px solid #6a203b;border-radius:20px 20px 8px 8px;box-shadow:inset 0 4px 0 #ffffff24,0 6px 14px #4b193128;position:relative;color:#ffdecc;font:32px/50px Georgia;text-align:center}
+.slot:after{content:'';position:absolute;bottom:9px;left:8%;width:84%;height:10px;background:#301320;border-radius:8px;box-shadow:0 2px 1px #ffffff44}
+.print{margin:-14px auto 0;width:228px;padding:0 15px 22px;position:relative;overflow:hidden}
+#strip{display:block;width:100%;height:auto;box-shadow:0 8px 14px #51213429;transform:translateY(-77%);transition:transform 1.35s cubic-bezier(.3,.7,.3,1)}
+.print{max-height:147px;transition:max-height 1.35s cubic-bezier(.3,.7,.3,1)}
+.booth.ready .print{max-height:505px}.booth.ready #strip{transform:translateY(0)}
+.dates{background:#f0d9d3;padding:62px 18px 54px}
+.dates .eyebrow{color:#91384d}.dates h2{color:#501b30;font-size:clamp(2.6rem,5vw,4rem);margin:10px auto 30px}
+.ticket{width:min(100%,580px);margin:auto;display:flex;background:#fff9ed;box-shadow:0 12px 22px #652c3a12;border-radius:10px;overflow:hidden;text-align:left;min-height:190px}
+.plan{padding:28px;flex:1;align-self:center}.plan h3{font-size:1.9rem;color:#79203f;margin-bottom:12px}.plan p{line-height:1.45}
+.stub{flex:0 0 23%;border-left:2px dashed #c79990;background:#ffe9dd;color:#832e48;display:grid;place-content:center;justify-items:center;font:italic 1rem Georgia}
+.stub span{font:2.5rem Georgia;margin-bottom:8px}
+.choose{justify-content:center}.dates #chosen:not(:empty){margin:20px auto 0;max-width:395px;color:#70213e;font:italic 1.2rem/1.5 Georgia}
+@media(max-width:720px){.souvenirs{flex-direction:column;gap:15px}.gift{text-align:center}.stripActions{justify-content:center}.plan{padding:21px 16px}.plan h3{font-size:1.6rem}.choose,.stripActions{gap:8px}.choose button,.stripActions .primary,.stripActions .outline{font-size:.9rem;padding:11px 14px}.booth{width:min(100%,288px)}}
